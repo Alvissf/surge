@@ -1,0 +1,13 @@
+# TradingView
+PROCESS-NAME,TradingView*
+DOMAIN-SUFFIX,tradingview.com
+DOMAIN-SUFFIX,tvremix.xyz
+# MT5
+PROCESS-NAME,wineserver*
+DOMAIN-SUFFIX,cdnfx.net
+DOMAIN-SUFFIX,mql5.com
+IP-CIDR,31.14.254.184/32,no-resolve
+# Thetradingpit
+DOMAIN-SUFFIX,thetradingpit.com
+# Substack
+DOMAIN-SUFFIX,substack.com

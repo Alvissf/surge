@@ -11,6 +11,7 @@ DOMAIN,push.ele.me
 # bilibili
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN,data.bilibili.com
+URL-REGEX,/\d+/resolve
 # sentry.io
 DOMAIN-SUFFIX,sentry.io
 # segment

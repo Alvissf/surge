@@ -11,3 +11,5 @@ IP-CIDR,31.14.254.184/32,no-resolve
 DOMAIN-SUFFIX,thetradingpit.com
 # Substack
 DOMAIN-SUFFIX,substack.com
+# Dayflow
+PROCESS-NAME,Dayflow*

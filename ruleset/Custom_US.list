@@ -1,5 +1,5 @@
 # TradingView
-PROCESS-NAME,TradingView*
+PROCESS-NAME,TradingView*,include-children
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,tvremix.xyz
 # MT5
@@ -12,4 +12,4 @@ DOMAIN-SUFFIX,thetradingpit.com
 # Substack
 DOMAIN-SUFFIX,substack.com
 # Dayflow
-PROCESS-NAME,Dayflow*
+PROCESS-NAME,Dayflow*,include-children
